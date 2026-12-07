@@ -9,7 +9,7 @@ image:
     - name: ghcr-secret
   pullPolicy: IfNotPresent
   repository: ghcr.io/fitnest-code/support-backend
-  tag: production-46c8bee
+  tag: production-b85b489
 networkPolicy:
   allowedServices: []
   enabled: true
@@ -34,7 +34,6 @@ keyVault:
   name: kv-fitnest-prod-app
   tenantId: 47e0c278-4435-4f2d-b6af-a07e7170c640
   identityClientId: 996b1825-8209-4d9c-8d98-571436fb8064
-
 # Tracing agent (OpenTelemetry Java). Instrumentation CR: fitnest-production/ratatouille
 podAnnotations:
   instrumentation.opentelemetry.io/inject-java: ratatouille
