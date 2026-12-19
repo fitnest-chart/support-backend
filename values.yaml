@@ -9,7 +9,7 @@ image:
     - name: ghcr-secret
   pullPolicy: IfNotPresent
   repository: ghcr.io/fitnest-code/support-backend
-  tag: development-1833101
+  tag: development-889da8c
 networkPolicy:
   allowedServices: []
   enabled: true
